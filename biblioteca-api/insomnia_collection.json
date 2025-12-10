@@ -1,0 +1,193 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2024-12-05",
+  "__export_source": "insomnia.desktop.app:v2023.5.8",
+  "resources": [
+    {
+      "_id": "req_1",
+      "parentId": "fld_1",
+      "name": "1. Criar Livro",
+      "description": "Cadastra um novo livro no sistema",
+      "method": "POST",
+      "url": "{{ base_url }}/livros",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"titulo\": \"Clean Code\",\n  \"autor\": \"Robert C. Martin\",\n  \"isbn\": \"978-0132350884\",\n  \"anoPublicacao\": 2008,\n  \"disponivel\": true\n}"
+      }
+    },
+    {
+      "_id": "req_2",
+      "parentId": "fld_1",
+      "name": "2. Listar Todos os Livros",
+      "description": "Retorna todos os livros cadastrados",
+      "method": "GET",
+      "url": "{{ base_url }}/livros"
+    },
+    {
+      "_id": "req_3",
+      "parentId": "fld_1",
+      "name": "3. Buscar Livro por ID",
+      "description": "Retorna um livro específico",
+      "method": "GET",
+      "url": "{{ base_url }}/livros/1"
+    },
+    {
+      "_id": "req_4",
+      "parentId": "fld_1",
+      "name": "4. Atualizar Livro Completo (PUT)",
+      "description": "Atualiza todas as informações do livro",
+      "method": "PUT",
+      "url": "{{ base_url }}/livros/1",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"titulo\": \"Clean Code - Edição Atualizada\",\n  \"autor\": \"Robert C. Martin\",\n  \"isbn\": \"978-0132350884\",\n  \"anoPublicacao\": 2008,\n  \"disponivel\": false\n}"
+      }
+    },
+    {
+      "_id": "req_5",
+      "parentId": "fld_1",
+      "name": "5. Atualizar Livro Parcial (PATCH)",
+      "description": "Atualiza apenas campos específicos",
+      "method": "PATCH",
+      "url": "{{ base_url }}/livros/1",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"disponivel\": true\n}"
+      }
+    },
+    {
+      "_id": "req_6",
+      "parentId": "fld_1",
+      "name": "6. Excluir Livro",
+      "description": "Remove um livro do sistema",
+      "method": "DELETE",
+      "url": "{{ base_url }}/livros/1"
+    },
+    {
+      "_id": "req_7",
+      "parentId": "fld_2",
+      "name": "Design Patterns",
+      "method": "POST",
+      "url": "{{ base_url }}/livros",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"titulo\": \"Design Patterns\",\n  \"autor\": \"Gang of Four\",\n  \"isbn\": \"978-0201633610\",\n  \"anoPublicacao\": 1994,\n  \"disponivel\": true\n}"
+      }
+    },
+    {
+      "_id": "req_8",
+      "parentId": "fld_2",
+      "name": "1984",
+      "method": "POST",
+      "url": "{{ base_url }}/livros",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"titulo\": \"1984\",\n  \"autor\": \"George Orwell\",\n  \"isbn\": \"978-0451524935\",\n  \"anoPublicacao\": 1949,\n  \"disponivel\": false\n}"
+      }
+    },
+    {
+      "_id": "req_9",
+      "parentId": "fld_3",
+      "name": "ISBN Inválido",
+      "method": "POST",
+      "url": "{{ base_url }}/livros",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"titulo\": \"Teste ISBN Inválido\",\n  \"autor\": \"Autor Teste\",\n  \"isbn\": \"123\",\n  \"anoPublicacao\": 2020,\n  \"disponivel\": true\n}"
+      }
+    },
+    {
+      "_id": "req_10",
+      "parentId": "fld_3",
+      "name": "Ano Futuro",
+      "method": "POST",
+      "url": "{{ base_url }}/livros",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"titulo\": \"Livro do Futuro\",\n  \"autor\": \"Autor Teste\",\n  \"isbn\": \"978-1234567890\",\n  \"anoPublicacao\": 2030,\n  \"disponivel\": true\n}"
+      }
+    },
+    {
+      "_id": "req_11",
+      "parentId": "fld_3",
+      "name": "Campos Faltando",
+      "method": "POST",
+      "url": "{{ base_url }}/livros",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"titulo\": \"Livro Incompleto\",\n  \"autor\": \"Autor Teste\"\n}"
+      }
+    },
+    {
+      "_id": "env_1",
+      "name": "Base Environment",
+      "data": {
+        "base_url": "http://localhost:3000/api"
+      }
+    },
+    {
+      "_id": "fld_1",
+      "name": "📚 CRUD Livros",
+      "description": "Operações CRUD completas"
+    },
+    {
+      "_id": "fld_2",
+      "name": "📖 Livros Exemplo",
+      "description": "Livros para popular o banco"
+    },
+    {
+      "_id": "fld_3",
+      "name": "🧪 Testes de Validação",
+      "description": "Testes de erro e validação"
+    }
+  ]
+}

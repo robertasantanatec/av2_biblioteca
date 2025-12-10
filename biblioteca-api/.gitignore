@@ -1,0 +1,37 @@
+# Dependências
+node_modules/
+
+# Banco de dados SQLite
+*.sqlite
+*.db
+
+# Arquivos de build
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+.nyc_output/
